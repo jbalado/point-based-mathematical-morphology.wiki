@@ -18,12 +18,4 @@ It is available in Open Access at this [link](https://doi.org/10.1016/j.isprsjpr
 ## Application
 
 ## Citation
-``@article{balado2020mathematical,
-  title={Mathematical morphology directly applied to point cloud data},
-  author={Balado, Jesus and Van Oosterom, Peter and Diaz-Vilariño, Lucia and Meijers, Martijn},
-  journal={ISPRS Journal of Photogrammetry and Remote Sensing},
-  volume={168},> 
-  pages={208--220},
-  year={2020},
-  publisher={Elsevier}
-}``
+Balado, J., Van Oosterom, P., Díaz-Vilariño, L., & Meijers, M. (2020). Mathematical morphology directly applied to point cloud data. ISPRS Journal of Photogrammetry and Remote Sensing, 168, 208-220.
